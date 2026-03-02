@@ -4,7 +4,7 @@
 
 Меня зовут *Иван*, и я только начинаю обучаться <ins>Frontend'у</ins>
 
-Моя первая итоговая работа https://ermushev.github.io/mq-diploma/
+Моя первая [итоговая работа](https://ermushev.github.io/mq-diploma/), зацените)
 
 Кто заинтересован, пишите в личку :wink:
 
